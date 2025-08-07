@@ -1,4 +1,8 @@
 # Final Project: Article Summarizer
+## Module 7 Final Project
+## by: Jarred Gastreich
+https://github.com/jarjarredred/artticle-summarizer
+
 
 Complete the tasks in the Python Notebook in this repository.
 Make sure to add and push the pkl or text file of your scraped html (this is specified in the notebook)
